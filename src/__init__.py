@@ -1,0 +1,1 @@
+# Permite ejecutar scripts como: python -m src.train_stage1_autoencoder
